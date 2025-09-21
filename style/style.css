@@ -3,10 +3,14 @@
   display: flex;
   flex-direction: row;
   align-items: center;
-  justify-content: ;
+  justify-content: space-around;
+  border: 1px solid black;
+  padding-top: 10px;
+  padding-bottom: 10px;
 }
 .logo {
   height: 50px;
+  cursor: pointer;
 }
 .navbuttons {
   background-color: #d92c54;
@@ -15,13 +19,15 @@
   font-weight: bold;
   color: white;
   border-radius: 50px;
+  cursor: pointer;
 }
 .profile {
   border-radius: 150px;
   height: 50px;
+  cursor: pointer;
 }
-.navlinks{
-    display: flex;
-    align-items: center;
-    gap: 10px;
+.navlinks {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
